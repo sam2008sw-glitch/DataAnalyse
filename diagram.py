@@ -1,6 +1,4 @@
-
 import matplotlib.pyplot as plt
-
 def show_histogram(data):
     plt.hist(data, bins=10)
 
